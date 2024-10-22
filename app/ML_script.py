@@ -11,8 +11,7 @@ do_f3 = True
 
 import json
 
-with open('app/Dict.json', 'r', encoding='utf-8') as DictJsonFile:
-    Dict = json.load(DictJsonFile)
+Dict = json.load(open("app/Dict.json"))
 
 # print(type(Dict))
 # Get the absolute path to the directory where the script is located
