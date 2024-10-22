@@ -1,0 +1,10 @@
+app/__pycache__/
+app/input_1.jpg
+app/input_2.jpg
+app/input_3.jpg
+app/ocr_results.txt
+app/out_input_1.jpg
+app/out_input_2.jpg
+app/out_input_3.jpg
+app/translation.txt
+app/uploads/input.jpg
