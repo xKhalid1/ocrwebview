@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translation Result</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='translationPage.css') }}">
+</head>
+<body>
+    <div class="container">
+        {% if img %}
+            <h1>Uploaded Image</h1>
+            <img src="{{ url_for('uploaded_file', filename=img) }}" alt="Uploaded Image">
+        {% else %}
+            <h1>Image should appear here...</h1>
+        {% endif %}
+
+        <h2>Page {{found_page}} Translation:</h2> 
+        <h2><a href="https://quran.com/page/{{found_page}}" target="_blank">Page {{found_page}} Translation:</a></h2>
+        <p>{{ translation|safe }}</p>
+
+        <a class="button-62" role="button" href="{{ url_for('index') }}" class="button">Home Page</a>
+    </div>
+</body>
+</html>
