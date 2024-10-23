@@ -56,7 +56,7 @@ def upload():
     file.save(file_path)
 
     # Run the script to process the image
-    # ML_main() 
+    ML_main() 
     tr()
     found_page = retFP() #pass page number to translation page
 
